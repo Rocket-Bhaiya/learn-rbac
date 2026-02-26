@@ -1,0 +1,13 @@
+{
+  "/users": {
+    "GET": ["user"]
+  },
+
+  "/all-users": {
+    "GET": ["root", "su admin", "manager"],
+    "POST": ["admin", "su admin"],
+    "PUT": ["admin", "su admin"],
+    "PATCH": ["admin", "su admin"],
+    "DELETE": ["admin", "su admin"]
+  }
+}

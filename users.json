@@ -1,0 +1,27 @@
+[
+    {
+        "userId": 101,
+        "username": "rocket",
+        "password": "root123"
+    },
+    {
+        "userId": 102,
+        "username": "superadmin",
+        "password": "suadmin123"
+    },
+    {
+        "userId": 103,
+        "username": "admin_01",
+        "password": "admin123"
+    },
+    {
+        "userId": 104,
+        "username": "manager_01",
+        "password": "manager123"
+    },
+    {
+        "userId": 105,
+        "username": "manager_02",
+        "password": "manager321"
+    }
+]

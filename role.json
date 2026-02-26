@@ -1,0 +1,8 @@
+{
+    "roles": [
+        { "roleId": 1, "role": "root" },
+        { "roleId": 2, "role": "su admin" },
+        { "roleId": 3, "role": "admin" },
+        { "roleId": 4, "role": "manager" }
+    ]
+}

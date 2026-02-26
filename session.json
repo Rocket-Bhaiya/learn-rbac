@@ -1,0 +1,9 @@
+{
+  "sessions": [
+    { "userId": 101, "sessionToken": "a7b3c9d2e5f8g1h4j6k9m2n5p8q1r4t7" },
+    { "userId": 102, "sessionToken": "x9y2z5a8b1c4d7e0f3g6h9i2j5k8l1m4" },
+    { "userId": 103, "sessionToken": "p3q6r9s2t5u8v1w4x7y0z3a6b9c2d5e8" },
+    { "userId": 104, "sessionToken": "f1g4h7i0j3k6l9m2n5o8p1q4r7s0t3u6" },
+    { "userId": 105, "sessionToken": "v9w2x5y8z1a4b7c0d3e6f9g2h5i8j1k4" }
+  ]
+}
